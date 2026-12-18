@@ -1,0 +1,16 @@
+{
+  "name": "voicemorph-signaling",
+  "version": "1.0.0",
+  "description": "WebSocket signaling and HTTPS reverse proxy for VoiceMorph AI WebRTC calling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "proxy": "node https-proxy.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "http-proxy": "^1.18.1",
+    "selfsigned": "^2.4.1",
+    "ws": "^8.18.0"
+  }
+}
